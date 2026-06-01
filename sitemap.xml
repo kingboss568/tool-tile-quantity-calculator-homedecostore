@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://tile.homedecostore.net/</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tile.homedecostore.net/tool/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://tile.homedecostore.net/workspace/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://tile.homedecostore.net/templates/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://tile.homedecostore.net/reports/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://tile.homedecostore.net/library/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://tile.homedecostore.net/examples/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://tile.homedecostore.net/checklists/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://tile.homedecostore.net/integrations/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://tile.homedecostore.net/settings/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://tile.homedecostore.net/plans/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://tile.homedecostore.net/faq/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://tile.homedecostore.net/privacy/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+</urlset>

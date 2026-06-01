@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tile.homedecostore.net/sitemap.xml
