@@ -3,59 +3,71 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tool | Tile Quantity Calculator</title>
-  <meta name="description" content="Full working tool with copy, save, and JSON export actions.">
+  <title>Tile Quantity Calculator Tool | Tile Quantity Calculator</title>
+  <meta name="description" content="Run the Tile Quantity Calculator workflow with browser-side inputs, copy output, local save, and JSON export.">
   <link rel="canonical" href="https://tile.homedecostore.net/tool/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:title" content="Tile Quantity Calculator Tool | Tile Quantity Calculator">
+  <meta property="og:description" content="Run the Tile Quantity Calculator workflow with browser-side inputs, copy output, local save, and JSON export.">
+  <meta property="og:url" content="https://tile.homedecostore.net/tool/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://tile.homedecostore.net/assets/visual.png">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="google-adsense-account" content="ca-pub-0268893833921284">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0268893833921284" crossorigin="anonymous"></script>
+  <link rel="preload" as="image" href="../assets/visual.png">
   <link rel="stylesheet" href="../styles.css">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebPage","name":"Tile Quantity Calculator Tool","description":"Run the Tile Quantity Calculator workflow with browser-side inputs, copy output, local save, and JSON export.","url":"https://tile.homedecostore.net/tool/","applicationCategory":"BusinessApplication","isPartOf":{"@type":"WebSite","name":"Tile Quantity Calculator","url":"https://tile.homedecostore.net/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Tile Quantity Calculator","item":"https://tile.homedecostore.net/"},{"@type":"ListItem","position":2,"name":"Tile Quantity Calculator Tool","item":"https://tile.homedecostore.net/tool/"}]}]</script>
 </head>
-<body style="--bg:#f3f6f2;--panel:#fffdf7;--ink:#1e2927;--accent:#16736d;--accent-2:#bf7335;--line:#c9d5cf">
+<body style="--bg:#f4f6f1;--panel:#fffdfa;--ink:#17211f;--muted:#596661;--accent:#0f6f67;--accent-2:#b85f30;--line:#cad6d1;--dark:#13201f" data-archetype="home" data-layout="split">
   <header class="topbar">
-    <a class="brand" href="../"><span class="brand-mark">TI</span><span>homedecostore.net</span></a>
-    <nav class="nav" aria-label="Primary">
-      <a href="../tool/">Tool</a>
-      <a href="../templates/">Templates</a>
-      <a href="../workspace/">Workspace</a>
-      <a href="../plans/">Plans</a>
-    </nav>
+    <a class="brand" href="../"><span class="brand-mark">TQ</span><span>tile.homedecostore.net</span></a>
+    <nav class="nav" aria-label="Primary"><a href="../tool/">Tool</a><a href="../guides/">Guides</a><a href="../library/">Library</a><a href="../templates/">Templates</a><a href="../compare/">Compare</a></nav>
   </header>
   <main>
-    <section class="app-grid"><nav class="side-nav" aria-label="App sections"><a href="../" >Dashboard</a><a href="../tool/" aria-current="page">Tool</a><a href="../workspace/" >Workspace</a><a href="../templates/" >Templates</a><a href="../reports/" >Reports</a><a href="../library/" >Library</a><a href="../examples/" >Examples</a><a href="../checklists/" >Checklists</a><a href="../integrations/" >Integrations</a><a href="../settings/" >Settings</a><a href="../plans/" >Plans</a><a href="../faq/" >FAQ</a></nav><div class="workspace-main"><section class="hero-tool" id="tool">
+    <section class="hero hero-split">
+    <div class="hero-copy">
+      <p class="eyebrow">Working tool</p>
+      <h1>Tile Quantity Calculator Tool</h1>
+      <p class="lede">Run the Tile Quantity Calculator workflow with browser-side inputs, copy output, local save, and JSON export.</p>
+      <div class="action-row">
+        <a class="button" href="../tool/">Plan the material package</a>
+        <a class="button secondary" href="../guides/">Read guides</a>
+      </div>
+      <div class="hero-stats">
+        <div><span>Pages</span><strong>121</strong></div>
+        <div><span>Family</span><strong>Home Material Studio</strong></div>
+        <div><span>Export</span><strong>Copy / JSON</strong></div>
+      </div>
+    </div>
+    <figure class="visual-frame">
+      <img src="../assets/visual.png" alt="Tile Quantity Calculator visual interface concept">
+    </figure>
+  </section><section class="tool-stage" id="tool">
     <div class="tool-panel">
-      <div class="panel-heading"><h2>Inputs</h2><span class="pill">76 / 85</span></div>
+      <div class="panel-heading"><span>Inputs</span><strong>calculator</strong></div>
       <div class="fields-grid" id="toolFields"></div>
     </div>
     <div class="result-panel">
       <div class="result-toolbar">
-        <h2>Result</h2>
+        <div><span class="eyebrow">Live output</span><h2>Result</h2></div>
         <div class="toolbar-row">
           <button class="button secondary" id="copyExport" type="button">Copy output</button>
-          <button class="button secondary" type="button" data-save-current>Save project</button>
-          <button class="button" type="button" data-download-current>Download JSON</button>
+          <button class="button secondary" type="button" data-save-current>Save</button>
+          <button class="button" type="button" data-download-current>Export JSON</button>
         </div>
       </div>
       <div id="toolResult"></div>
-      <div class="ad-unit" aria-label="Advertisement"><span>Advertisement</span></div>
     </div>
-  </section>
-  <section class="content-band">
-    <div class="section-heading"><h2>Use Cases</h2><p>Built for repeat workflows, not one-off thin content.</p></div>
-    <div class="example-grid" id="examples"></div>
-  </section>
-  <section class="content-band">
-    <div class="section-heading"><h2>Limits</h2><p>Every generated result needs professional review before publication or project issue.</p></div>
-    <ul class="checklist" id="limits"></ul>
-  </section>
-  <section class="content-band">
-    <div class="section-heading"><h2>FAQ</h2><p>Short support answers for the SaaS pilot.</p></div>
-    <div id="faq"></div>
-  </section></div></section>
-    
+  </section><aside class="ad-unit" aria-label="Advertisement">
+    <span>Advertisement</span>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-0268893833921284" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  </aside>
   </main>
-  <footer class="footer"><span>Tile Quantity Calculator for homedecostore.net</span><a href="../privacy/">Privacy</a></footer>
-  <script>window.SITE_CONFIG = {"title":"Tile Quantity Calculator","kind":"calculator","fields":[{"id":"width","label":"Width","type":"number","default":12,"min":0,"step":"1","hint":""},{"id":"length","label":"Length","type":"number","default":18,"min":0,"step":"1","hint":""},{"id":"waste","label":"Waste %","type":"number","default":12,"min":0,"step":"1","hint":""},{"id":"unitCost","label":"Cost per sq ft","type":"number","default":4.5,"min":0,"step":"0.01","hint":""}],"data":{},"engine":{"outputs":[{"label":"Base area","expr":"width * length","unit":"sq ft"},{"label":"Order quantity","expr":"width * length * (1 + waste / 100)","unit":"sq ft"},{"label":"Material budget","expr":"width * length * (1 + waste / 100) * unitCost","format":"money"}],"rules":[],"defaultAdvice":"The result is ready for a planning pass. Review unit assumptions before using it in a live job."},"examples":[{"title":"First working pass","body":"Tile Quantity Calculator turns a loose input into a copy-ready output that can be reviewed, saved, or exported."},{"title":"Repeat workflow","body":"The browser workspace keeps saved projects local so repeat visitors can use the same tool without a backend login."},{"title":"Professional review","body":"Use the result as a structured starter, then confirm local rules, project standards, prices, and assumptions before final use."}],"faq":[{"q":"Is Tile Quantity Calculator free to use?","a":"Yes. This pilot is a free browser-side SaaS utility with copy, save, and JSON export actions."},{"q":"Does it replace a licensed professional?","a":"No. It creates a useful first pass and checking structure; final decisions still need qualified review."},{"q":"Where are saved projects stored?","a":"Saved projects are kept in this browser's localStorage for the static pilot build."}],"limits":["Do not treat generated outputs as legal, code, engineering, tax, or safety certification.","No private credentials are required by this static site.","Ad placements stay outside primary action controls."]};</script>
+  <footer class="footer"><span>Tile Quantity Calculator for homedecostore.net</span><a href="../privacy/">Privacy</a><a href="../sitemap.xml">Sitemap</a></footer>
+  <script>window.SITE_CONFIG = {"title":"Tile Quantity Calculator","kind":"calculator","fields":[{"id":"quantity","label":"Area","type":"number","default":116,"min":0,"step":"1","hint":""},{"id":"unitCost","label":"Unit cost","type":"number","default":16,"min":0,"step":"0.01","hint":"Use a planning number; verify current pricing."},{"id":"waste","label":"Waste or contingency percent","type":"number","default":12,"min":0,"step":"0.1","hint":"Allowance for uncertainty."},{"id":"mode","label":"Planning mode","type":"select","options":["Quick estimate","Review pass","Client draft","Internal QA"],"default":"Review pass","hint":""}],"data":{},"engine":{"outputs":[{"label":"Base total","expr":"quantity * unitCost","format":"money"},{"label":"Allowance","expr":"quantity * unitCost * waste / 100","format":"money"},{"label":"Recommended total","expr":"quantity * unitCost * (1 + waste / 100)","format":"money"}],"rules":[{"if":"waste < 5","text":"Allowance is tight. Add a review note before issuing this estimate."},{"if":"quantity > 100","text":"Large quantity detected. Split by room, floor, phase, or batch before final pricing."}],"defaultAdvice":"Tile Quantity Calculator produced a planning result. Confirm units, prices, and assumptions before publishing."},"examples":[{"title":"Tool-first workflow","body":"Tile Quantity Calculator opens with the working controls so visitors can act before reading long support content."},{"title":"Reference depth","body":"Each supporting page explains a specific home material studio decision, risk, or template pattern for search and repeat use."},{"title":"Review-ready export","body":"Outputs are structured for copy, JSON download, and human review rather than pretending to replace a professional."}],"faq":[{"q":"What is Tile Quantity Calculator?","a":"Tile Quantity Calculator is a browser-side SaaS utility with a working tool, reference pages, templates, and exportable notes."},{"q":"Where is data stored?","a":"The static build stores saved projects in this browser only. It does not require login credentials."},{"q":"Can this replace professional review?","a":"No. It creates a clear first pass and checklist, but final use still needs qualified review."}],"limits":["This static tool does not provide legal, engineering, safety, tax, or code certification.","AdSense is present, but primary controls stay visually separate from ad areas.","Outputs should be checked against current project standards, local rules, and live pricing."]};</script>
   <script src="../app.js"></script>
   <script src="../saas.js"></script>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </body>
 </html>
